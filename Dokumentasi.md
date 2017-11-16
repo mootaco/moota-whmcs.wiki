@@ -59,19 +59,19 @@ Berikut adalah langkah-langkah instalasi plugin:
 
   - Setelah proses unggah selesai, berikut tampilan yang akan anda lihat:
 
-    ![Pilih file](https://i.imgur.com/nut4QrP.png)
+    ![Unggah selesai](https://i.imgur.com/nut4QrP.png)
 
   - Extract file `moota-whmcs.zip`:
 
-    ![Pilih file](https://i.imgur.com/p4zNYTq.png)
+    ![Extract moota-whmcs.zip](https://i.imgur.com/p4zNYTq.png)
 
   - Tekan tombol `Extract File(s)`:
 
-    ![Pilih file](https://i.imgur.com/wedV0Mn.png)
+    ![Tombol Extract File(s)](https://i.imgur.com/wedV0Mn.png)
 
   - Setelah proses ekstraksi selesai, berikut isi folder `/home/username/tmp`:
 
-    ![Pilih file](https://i.imgur.com/NwNuHa0.png)
+    ![Ekstraksi selesai](https://i.imgur.com/NwNuHa0.png)
 
   - Masuk ke folder `/home/username/tmp/moota-whmcs/modules/gateways/`,  
     lalu pilih ketiga item berikut:
@@ -81,13 +81,13 @@ Berikut adalah langkah-langkah instalasi plugin:
 
     klik kanan, lalu tekan `Move`
 
-    ![Pilih file](https://i.imgur.com/pQA27Qg.png)
+    ![Move](https://i.imgur.com/pQA27Qg.png)
 
   - \[[Asumsi](#Asumsi)\] Masukkan target untuk pemindahan item, sebagai asumsi:  
 
     `/public_html/whmcs/modules/gateways`
 
-    ![Pilih file](https://i.imgur.com/MWPvQAY.png)
+    ![Move: Target](https://i.imgur.com/MWPvQAY.png)
 
   - \[[Asumsi](#Asumsi)\] Pastikan di folder berikut:  
 
@@ -97,7 +97,7 @@ Berikut adalah langkah-langkah instalasi plugin:
         - folder `moota`
         - file `moota.php`
 
-    ![Pilih file](https://i.imgur.com/xfcssnJ.png)
+    ![Verifikasi pertama](https://i.imgur.com/xfcssnJ.png)
 
   - \[[Asumsi](#Asumsi)\] Pastikan di folder berikut:  
 
@@ -106,10 +106,34 @@ Berikut adalah langkah-langkah instalasi plugin:
     ada item berikut:
         - file `moota.php`
 
-    ![Pilih file](https://i.imgur.com/WslWDFL.png)
+    ![Verifikasi kedua](https://i.imgur.com/WslWDFL.png)
+
+  - Login ke WHMCS admin anda, lalu masuk ke menu:  
+    `Setup > Payments > Payment Gateways`
+
+    ![Menu Payment Gateways](https://i.imgur.com/IpSG4AZ.png)
+
+  - Pilih tab: `All Payment Gateways`, lalu tekan tombol:  
+    `Moota Payment Gateway` untuk meng-aktifasi plugin
+
+    ![Aktifasi: Moota Payment Gateway](https://i.imgur.com/5aj0BHm.png)
+
+  - Aktifasi berhasil
+
+    ![Aktifasi berhasil](https://i.imgur.com/TTATs04.png)
 
 #### Konfigurasi
 
+  - Login ke WHMCS admin anda, lalu masuk ke menu:  
+    `Setup > Payments > Payment Gateways`
+
+    ![Menu Payment Gateways](https://i.imgur.com/IpSG4AZ.png)
+
+  - Masuk ke tab: `Manage Existing Gateways`, untuk merubah setting awal plugin.  
+    Anda hanya perlu memasukkan `API Key` anda, dan ini dapat anda dapatkan  
+    melalui: https://app.moota.co/settings?tab=api
+
+    ![Aktifasi berhasil](https://i.imgur.com/aJV80Ez.png)
 ---
 
 #### Penjelasan
